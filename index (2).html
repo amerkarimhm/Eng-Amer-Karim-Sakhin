@@ -371,7 +371,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;margin-top:20px;font
     }
     $("cityRows").innerHTML=rows;
 
-    $("tbadge").textContent=ar(s.hot,0)+"°C";
+    $("tbadge").textContent=String(Math.round(s.hot))+"°C";
     $("lvl").style.height=Math.max(18,Math.min(86,20+s.cov*70))+"%";
     $("sun").style.opacity=(0.65+s.cov*0.35).toFixed(2);
     $("colB").style.opacity=r.panels>=2?1:0.25;
