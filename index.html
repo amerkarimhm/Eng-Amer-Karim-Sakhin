@@ -59,9 +59,12 @@ h1{font-size:clamp(1.7rem,3.4vw,2.6rem)}
 .col i{position:absolute;left:4px;right:4px;height:2px;background:rgba(67,198,192,.35);border-radius:2px}
 .col i:nth-child(1){top:8px}.col i:nth-child(2){top:15px}.col i:nth-child(3){top:22px}.col i:nth-child(4){top:29px}.col i:nth-child(5){top:36px}
 .colA{right:126px}.colB{right:24px}
-.tank{right:126px;bottom:112px;width:96px;height:52px;border-radius:26px;background:linear-gradient(180deg,#cfe3ea,#8fb3c2);border:1px solid #dfeef4;
-  box-shadow:inset 0 -8px 14px rgba(0,0,0,.18)}
-.tank .lvl{position:absolute;left:6px;right:6px;bottom:6px;height:22px;border-radius:0 0 20px 20px;background:linear-gradient(180deg,#ff9a6a,#ef6b4a);opacity:.9}
+.colA::before,.colA::after{content:"";position:absolute;top:-9px;width:6px;height:10px;border-radius:2px;background:linear-gradient(90deg,#6f8fa3,#a9c3d0)}
+.colA::before{left:16px}.colA::after{right:16px}
+.tank{right:126px;bottom:114px;width:96px;height:50px;border-radius:24px;background:linear-gradient(180deg,#e6eff3,#a7c1cd 55%,#8aa7b5);border:1px solid #eaf4f8;
+  box-shadow:inset 0 -6px 12px rgba(0,0,0,.22),0 3px 8px rgba(0,0,0,.3)}
+.tank::after{content:"";position:absolute;left:14px;right:14px;top:5px;height:6px;border-radius:4px;background:rgba(255,255,255,.35)}
+.tank .lvl{position:absolute;left:8px;bottom:7px;width:11px;height:22px;border-radius:6px;background:linear-gradient(180deg,#ffb08a,#ef6b4a);box-shadow:0 0 8px rgba(239,107,74,.5)}
 .pipe{background:linear-gradient(90deg,#6f8fa3,#a9c3d0);border-radius:3px}
 .p1{right:60px;bottom:96px;width:6px;height:26px}
 .p2{right:40px;bottom:66px;width:78px;height:6px}
@@ -70,7 +73,7 @@ h1{font-size:clamp(1.7rem,3.4vw,2.6rem)}
 .drop{left:296px;bottom:14px;width:5px;height:5px;border-radius:50% 50% 50% 0;background:var(--hot);transform:rotate(45deg);animation:drip 2.6s linear infinite}
 .drop.d2{animation-delay:.9s}.drop.d3{animation-delay:1.8s}
 @keyframes drip{0%{transform:translateY(-34px) rotate(45deg);opacity:0}20%{opacity:1}85%{opacity:1}100%{transform:translateY(8px) rotate(45deg);opacity:0}}
-.cap{position:absolute;top:12px;left:12px;text-align:left;font-size:.7rem;color:var(--mut);line-height:1.5}
+.cap{position:absolute;top:12px;right:12px;text-align:right;font-size:.7rem;color:var(--mut);line-height:1.5}
 .cap b{display:block;color:#dbe9f1;font-size:.78rem}
 .tbadge{position:absolute;left:12px;bottom:12px;background:rgba(239,107,74,.16);border:1px solid rgba(239,107,74,.5);color:#ffb59f;
   border-radius:999px;padding:2px 10px;font-size:.74rem;font-weight:700;direction:ltr}
